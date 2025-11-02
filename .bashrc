@@ -20,7 +20,8 @@ export PATH="$HOME/.local/bin:$PATH"
 export PAGER=most
 export GOPATH="$HOME/.local/go"
 export IMGVIEWER='feh'
-export MAKEFLAGS="-j4"
+export MAKEFLAGS="-j2"
+export CHROMIUM_FLAGS="--ozone-platform=wayland --enable-features=UseOzonePlatform"
 
 export FZF_DEFAULT_OPTS="
 	--color=fg:#908caa,bg:#191724,hl:#ebbcba
@@ -121,3 +122,4 @@ alias ff="ffmpeg -framerate 16 -f x11grab -s 1920x1080 -i :0.0+0,0 Output.mkv"
 alias rec="ffmpeg -framerate 24 -f x11grab -video_size 1920x1080 -i :0.0+1366,0 -preset ultrafast -crf 8 ~/Recordings/Output.mkv"
 alias f="ffmpeg -framerate 24 -f x11grab -video_size 1366x768 -i :0.0+0,0 -preset ultrafast -crf 8 ~/Recordings/Output.mkv"
 alias cam="ffplay -f v4l2 -framerate 29 -video_size 1280x720 /dev/video0"
+alias show="feh -z -F -D 6"

@@ -1,7 +1,28 @@
-#!/bin/bash
+#!/usr/bin/env bash
 
-# Download instagrame saved videos or images
+set -euo pipefail
 
-python ~/Public/615_import_firefox_session.py
+# Download Instagram saved videos or images
+
+if [ "${1:-}" ]; then
+	username="$1"
+else
+	read -r -p "Instagram username: " username
+fi
+
+if [ -z "$username" ]; then
+	echo "No username provided. Exiting."
+	exit 1
+fi
+
+# Remove any leftover iterator/cache files
+if ls \:saved/*.json.xz &>/dev/null; then
+	echo "Removing old iterator files..."
+	rm -f :saved/*.json.xz
+fi
+
+python ~/615_import_firefox_session.py
+
 sleep 1s
-instaloader --login one_to_mini :saved --no-metadata-json --no-video-thumbnail
+
+instaloader --login "$username" :saved --no-metadata-json --no-video-thumbnail

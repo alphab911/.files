@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+
+dir="${1:-.}"  # use first argument or current directory if not given
+
+# make sure the directory exists
+if [ ! -d "$dir" ]; then
+	echo "Error: '$dir' is not a valid directory."
+	exit 1
+fi
+
+# find video files in that directory (non-recursive)
+files=("$dir"/*.{mp4,mkv,webm,avi,mov})
+
+# handle case with no matching files
+if [ ${#files[@]} -eq 0 ]; then
+	echo "No video files found in $dir."
+	exit 1
+fi
+
+# sort videos by duration (longest first)
+for f in "${files[@]}"; do
+	[ -f "$f" ] || continue
+	dur=$(ffprobe -v error -show_entries format=duration -of default=nk=1:nw=1 "$f" 2>/dev/null)
+	printf "%s\t%s\n" "$dur" "$f"
+done | sort -nr | cut -f2- | xargs mpv

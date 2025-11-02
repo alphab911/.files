@@ -7,5 +7,6 @@
     <property name="general-notification" type="bool" value="false"/>
     <property name="power-button-action" type="uint" value="4"/>
     <property name="show-tray-icon" type="bool" value="false"/>
+    <property name="dpms-enabled" type="bool" value="false"/>
   </property>
 </channel>

@@ -47,3 +47,6 @@
 *VT100.Translations: #override \n\
 	Shift Ctrl <Key>V:    insert-selection(CLIPBOARD) \n\
 	Shift Ctrl <Key>C:    copy-selection(CLIPBOARD)
+
+Xcursor.theme: Catppuccin-Mocha-Dark-Cursors
+Xcursor.size: 22

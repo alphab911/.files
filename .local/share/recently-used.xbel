@@ -2,4 +2,128 @@
 <xbel version="1.0"
       xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
       xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
-></xbel>
+>
+  <bookmark href="file:///home/sh/Data" added="2025-09-13T07:32:45.600436Z" modified="2025-10-14T00:45:39.420466Z" visited="2025-09-13T07:32:45.600439Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="Transmission" exec="&apos;transmission-gtk %u&apos;" modified="2025-10-14T00:45:39.420463Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///" added="2025-11-01T08:29:17.015128Z" modified="2025-11-01T08:35:20.489909Z" visited="2025-11-01T08:29:17.015130Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:groups>
+          <bookmark:group>baobab</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="baobab" exec="&apos;baobab %u&apos;" modified="2025-11-01T08:35:20.489906Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/sh/Usb/VIDEO-1/Gameplay%20Code%20Fixin&apos;.mp4" added="2025-11-02T15:22:43.648087Z" modified="2025-11-02T15:22:49.673817Z" visited="2025-11-02T15:22:43.648089Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="video/mp4"/>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2025-11-02T15:22:49.673815Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/sh/Usb/VIDEO-1/Minecraft%20Server%20Development%20%5Bv2422603514%5D.mp4" added="2025-11-02T15:23:15.010376Z" modified="2025-11-02T15:23:15.010386Z" visited="2025-11-02T15:23:15.010378Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="video/mp4"/>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2025-11-02T15:23:15.010383Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/sh/Usb/VIDEO-1/Andrew%20Wilson%20vs.%20SUPER%20Feminists!%20Misandrist%EF%BC%9F%20She%20HATES%20Brian%EF%BC%9F!%20300+%20Body%20Count%EF%BC%9F%20%EF%BD%9C%20Dating%20Talk%20%23183.mp4" added="2025-11-02T15:24:05.986464Z" modified="2025-11-02T15:24:05.986486Z" visited="2025-11-02T15:24:05.986466Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="video/mp4"/>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2025-11-02T15:24:05.986469Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/sh/Usb/VIDEO-1/%5Bno-mic%5D%20Evaluating%20Arch%20Linux%20on%20a%20virtual%20machine%20%5Bv2422001028%5D.mp4" added="2025-11-02T15:24:31.015845Z" modified="2025-11-02T15:24:31.015851Z" visited="2025-11-02T15:24:31.015846Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="video/mp4"/>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2025-11-02T15:24:31.015847Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/sh/Usb/VIDEO-1/Minecraft%20Mod%20Development%20%5Bv2519226438%5D.mp4" added="2025-11-02T15:24:48.005966Z" modified="2025-11-02T15:24:48.005973Z" visited="2025-11-02T15:24:48.005968Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="video/mp4"/>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2025-11-02T15:24:48.005970Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/sh/Usb/VIDEO-1/Lidl-Jai%20Game%20Dev%20%5Bv2523795493%5D.mp4" added="2025-11-02T15:25:18.994883Z" modified="2025-11-02T15:25:18.994893Z" visited="2025-11-02T15:25:18.994885Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="video/mp4"/>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2025-11-02T15:25:18.994888Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/sh/Usb/VIDEO-1/Lidl-Jai%20Game%20Dev%20%5Bv2532798527%5D.mp4" added="2025-11-02T15:25:30.451258Z" modified="2025-11-02T15:25:30.451265Z" visited="2025-11-02T15:25:30.451259Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="video/mp4"/>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2025-11-02T15:25:30.451262Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/sh/Usb/VIDEO-1/Andrew%20Wilson%20vs.%20Naima%20From%20Jubilee%20(Feminist,%20Leftist,%20Anti-Trump)%20%EF%BD%9C%20Whatever%20Debates%20%2320.mp4" added="2025-11-02T15:25:48.184314Z" modified="2025-11-02T15:25:48.184320Z" visited="2025-11-02T15:25:48.184315Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="video/mp4"/>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2025-11-02T15:25:48.184317Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/sh/Usb/VIDEO-1/Particle%20Draw%20Order.mp4" added="2025-11-02T15:26:08.478238Z" modified="2025-11-02T15:27:03.915777Z" visited="2025-11-02T15:26:08.478240Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="video/mp4"/>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2025-11-02T15:27:03.915773Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/sh/Usb/VIDEO-1/%F0%9F%94%A5%20MAGIC%20LINGERIE%20%20%E2%A7%B8%20Watch%20Party%20ep%2097%20%E2%A7%B8%20Best%20of%20Miami%20Swim%20Week%202025-07-07%2011_03.mp4" added="2025-11-02T15:28:03.072153Z" modified="2025-11-02T15:28:35.543601Z" visited="2025-11-02T15:28:03.072156Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="video/mp4"/>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2025-11-02T15:28:35.543595Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>
